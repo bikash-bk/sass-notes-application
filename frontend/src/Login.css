@@ -1,0 +1,89 @@
+/* Fullscreen gradient background */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Glassmorphism card */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  color: #fff;
+  text-align: center;
+}
+
+/* Title */
+.login-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Inputs */
+.login-input {
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: #fff;
+  color: #333;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.login-input:focus {
+  box-shadow: 0 0 0 2px #764ba2;
+}
+
+/* Button */
+.login-button {
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #fff;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.login-button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #5a67d8, #6b46c1);
+}
+
+/* Error */
+.login-error {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #ff6b6b;
+}
+
+/* Hint Section */
+.login-hint {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: #e2e8f0;
+  text-align: left;
+}
+.login-hint ul {
+  margin-top: 0.5rem;
+  padding-left: 1.2rem;
+}
